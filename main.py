@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "Sorry I'm late — my cat is asleep on my warm shoes, staring like I owe her rent, and moving her voids our treaty."
+ENTRY = "Sorry, boss — my cat's asleep on my warm shoes giving me the unblinking stare, and I'd rather miss the 9 a.m. than break our treaty."
 
 
 def main() -> None:
